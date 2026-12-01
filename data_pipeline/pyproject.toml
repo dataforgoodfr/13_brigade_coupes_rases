@@ -7,12 +7,12 @@ license = "MIT"
 readme = "README.md"
 requires-python = ">=3.14,<4.0"
 dependencies = [
-    "boto3>=1.37.12,<2.0.0",
+    "boto3>=1.44.16,<2.0.0",
     "dask-geopandas>=0.5.0,<0.6.0",
-    "earthengine-api>=1.7.43,<2.0.0",
+    "earthengine-api>=1.7.53,<2.0.0",
     "geoalchemy2>=0.20.0,<0.21.0",
     "geopandas>=1.0.1,<2.0.0",
-    "google-cloud-storage>=3,<4.0.0",
+    "google-cloud-storage>=3.17.2,<4.0.0",
     "numpy>=2.2.3,<3.0.0",
     "pandas>=3.0.5,<4.0.0",
     "psycopg[binary]>=3.3.6,<4.0.0",
@@ -22,7 +22,7 @@ dependencies = [
     "rasterio>=1.4.3,<2.0.0",
     "requests>=2.32.3,<3.0.0",
     "shapely>=2.1.0,<3.0.0",
-    "sqlalchemy>=2.1.4,<3.0.0",
+    "sqlalchemy>=2.1.9,<3.0.0",
     "tqdm>=4.67.1,<5.0.0",
 ]
 
@@ -33,14 +33,14 @@ package-mode = false
 pre-commit = "^4.6.2"
 pytest = "^9.1.1"
 pytest-cov = "^7.0.0"
-httpx = "^0.28.1"
-moto = "^5.1.1"
+httpx = "^0.29.0"
+moto = "^5.2.6"
 mypy = "^2.3.1"
 types-requests = "^2.32.0.20250328"
 pandas-stubs = "^3.0.5"
 types-tqdm = "^4.67.0.20250319"
-boto3-stubs = "^1.37.12"
-types-shapely = "^2.0"
+boto3-stubs = "^1.44.13"
+types-shapely = "^2.2"
 
 [build-system]
 requires = ["poetry-core"]
