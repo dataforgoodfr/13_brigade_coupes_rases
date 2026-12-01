@@ -17,28 +17,28 @@ package-mode = false
 pre-commit = "^4.6.2"
 pytest = "^9.1.1"
 pytest-cov = "^7.0.0"
-httpx = "^0.28.1"
+httpx = "^0.29.0"
 ipykernel = "^7.3.0"
 mypy = "^2.3.1"
-boto3-stubs = "^1.35.0"
-types-shapely = "^2.0"
+boto3-stubs = "^1.44.13"
+types-shapely = "^2.2"
 
 [tool.poetry.group.backend.dependencies]
 python = "^3.14"
-fastapi = "^0.162.0"
-sqlalchemy = "^2.1.4"
+fastapi = "^0.165.0"
+sqlalchemy = "^2.1.9"
 psycopg = { extras = ["binary"], version = "^3.3.6" }
 pydantic-settings = "^2.7.1"
-uvicorn = "^0.54.0"
-geoalchemy2 = "^0.20.0"
+uvicorn = "^0.55.0"
+geoalchemy2 = "^0.21.0"
 alembic = "^1.14.1"
-pydantic = { extras = ["email"], version = "^2.7.1" }
+pydantic = { extras = ["email"], version = "^2.14.4" }
 shapely = "^2.0.7"
 pyjwt = "^2.10.1"
 bcrypt = "^5.0.0"
-python-multipart = "^0.0.32"
+python-multipart = "^0.0.34"
 geojson-pydantic = "^2.1.2"
-boto3 = "^1.35.0"
+boto3 = "^1.44.13"
 
 # Tests : `make test-unit` (sans base de données) ou `make test` (tout, avec
 # couverture). Les marqueurs unit / integration sont posés automatiquement
